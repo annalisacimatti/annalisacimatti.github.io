@@ -2,16 +2,18 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='[#](https://crypto.unibe.ch)'> Cryptology and Data Security Research Group 
+subtitle: 
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>Institute of Computer Science</p>
+    <p>University of Bern</p>
+    <p>Neubrückstrasse 10</p>
+    <p>3012 Bern, Switzerland</p>
+    <p>Office 114</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
