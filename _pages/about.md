@@ -14,7 +14,7 @@ profile:
     <p>Your City, State 12345</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+social: false # includes social icons at the bottom of the page
 
 announcements:
   enabled: false # includes a list of news items
@@ -27,5 +27,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I’m a PhD student in the Cryptology and Data Security Group at the University of Bern. My research interests lie in distributed cryptography, with a particular focus on threshold cryptosystems. I began exploring this area during my master’s thesis at Roma Tre University, where I designed a new signature scheme called D-FROST. This work, conducted in collaboration with the Bank of Italy, addresses the need for a dynamic Schnorr threshold signature scheme. My current work focuses on distributed key generation protocols, threshold signatures and quorum systems.
+I’m a PhD student in the [Cryptology and Data Security Group](https://crypto.unibe.ch) at the University of Bern. My research interests lie in distributed cryptography, with a particular focus on threshold cryptosystems. 
+I began exploring this area during my master’s thesis at Roma Tre University, where I designed a new signature scheme called D-FROST. This work, conducted in collaboration with the [Bank of Italy](https://www.bankit.art), addresses the need for a dynamic Schnorr threshold signature scheme. 
+
+My current work focuses on distributed key generation protocols, threshold signatures and quorum systems.
 
