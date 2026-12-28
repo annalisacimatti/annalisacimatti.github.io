@@ -9,7 +9,6 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Institute of Computer Science</p>
     <p>University of Bern</p>
     <p>Neubrückstrasse 10</p>
     <p>3012 Bern, Switzerland</p>
