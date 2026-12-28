@@ -13,7 +13,7 @@ calendar: true
 - Spring Semester 2026: _Algorithmen, Wahrscheinlichkeit und Information_
 - Spring Semester 2025: _Seminar on Cryptography and Data Security_
 
----
+<br>
 
 ## thesis supervision
 
