@@ -2,14 +2,28 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: Course materials, schedules, and resources for classes taught.
+description: 
 nav: true
 nav_order: 6
 calendar: true
 ---
 
-This page displays a collection of courses with detailed schedules, materials, and resources. You can organize your courses by years, terms, or topics.
+## Courses
 
-{% include calendar.liquid calendar_id='test@gmail.com' timezone='Asia/Shanghai' %}
+- Spring Semester 2026: _Algorithmen, Wahrscheinlichkeit und Information_
+- Spring Semester 2025: _Seminar on Cryptography and Data Security_
 
-{% include courses.liquid %}
+## Thesis supervision
+
+Master Theses:
+
+- Batched Threshold Encryption, Beat Brändli, spring semester 2026, University of Bern
+
+Bachelor Theses:
+
+- Threshold Blind Signatures, Francisco Ribeiro, spring semester 2026, University of Bern
+
+- Secret Sharing Schemes, Nicolas Wildi, spring semester 2026, University of Bern
+
+- Erasure Codes in Distributed Protocols, Felix Leichtle, spring semester 2026, University of Bern
+
