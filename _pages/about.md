@@ -29,7 +29,9 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I’m a PhD student in the [Cryptology and Data Security Group](https://crypto.unibe.ch) at the University of Bern. My research interests lie in distributed cryptography, with a particular focus on threshold cryptosystems. 
+I’m a PhD student in the [Cryptology and Data Security Group](https://crypto.unibe.ch) at the University of Bern, under the supervision of Christian Cachin. 
+
+My research interests lie in distributed cryptography, with a particular focus on threshold cryptosystems. 
 I began exploring this area during my master’s thesis at Roma Tre University, where I designed a new signature scheme called D-FROST. This work, conducted in collaboration with the [Bank of Italy](https://www.bankit.art), addresses the need for a dynamic Schnorr threshold signature scheme. 
 
 My current work focuses on distributed key generation protocols, threshold signatures and quorum systems.
