@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /service/
-title: service
+title: Service
 description: Reviewing activities.
 nav: true
 nav_order: 10
